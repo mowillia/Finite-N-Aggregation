@@ -1,0 +1,12 @@
+1. alpha = N_A K_D L^3
+   length scale (L / x nm)^3 K_D[M]: x = 1.184 nm   (paper: 1.18 nm)
+   L =    100 nm: c1 = 1.661e-06 M; trees K_D < log(1/(1-f)) c1 = 1.75e-07 M (f c1 = 1.66e-07 M); 100-monomer chain K_D < 3.35e-09 M
+   L =   1000 nm: c1 = 1.661e-09 M; trees K_D < log(1/(1-f)) c1 = 1.75e-10 M (f c1 = 1.66e-10 M); 100-monomer chain K_D < 3.35e-12 M
+
+2. Appendix D constants (alpha = 1 unless stated; all scale linearly with alpha)
+   ladders: B = 1.6119 alpha (paper 1.61),  G(1) = 1.1943 alpha (paper 1.19)
+   wheels (alpha = 0.05): U = 0.1059 = 2.118 alpha (paper 2.12 alpha), H = 0.0307, H/U = 0.290 (paper 0.29)
+   wheels (alpha = 1.0): U = 2.1180 = 2.118 alpha (paper 2.12 alpha), H = 0.6134, H/U = 0.290 (paper 0.29)
+   prisms: F(R^2) = sum_(m>=3) Q_2m R^2m = 0.1046 alpha (paper 0.105)
+   unrooted trees: Q(R) = 0.5000 alpha (paper alpha/2; slow k^(-3/2) tail truncated at k = 2e4)
+

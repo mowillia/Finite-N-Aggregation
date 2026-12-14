@@ -1,0 +1,31 @@
+Closed forms vs exact recursion N Z_N = sum_k k Q_k Z_(N-k), alpha = 0.1
+
+chains:
+  N =      2  closed form 9.523809523810e-01  recursion 9.523809523810e-01  rel. diff 1.2e-16
+  N =      5  closed form 8.263318920728e-01  recursion 8.263318920728e-01  rel. diff 1.3e-16
+  N =     10  closed form 6.606735791378e-01  recursion 6.606735791378e-01  rel. diff 1.7e-16
+  N =    100  closed form 4.005572855156e-02  recursion 4.005572855156e-02  rel. diff 8.8e-15
+  N =   1000  closed form 2.476011392619e-07  recursion 2.476011392616e-07  rel. diff 9.1e-13
+  N =  10000  closed form 2.273575681066e-25  recursion 2.273575681067e-25  rel. diff 3.2e-13
+
+idealized rings:
+  N =      2  closed form 9.090909090909e-01  recursion 9.090909090909e-01  rel. diff 2.4e-16
+  N =      5  closed form 8.174359079158e-01  recursion 8.174359079158e-01  rel. diff 1.2e-15
+  N =     10  closed form 7.591380000911e-01  recursion 7.591380000911e-01  rel. diff 1.0e-15
+  N =    100  closed form 6.005322939093e-01  recursion 6.005322939093e-01  rel. diff 7.0e-14
+  N =   1000  closed form 4.768263201206e-01  recursion 4.768263201209e-01  rel. diff 5.6e-13
+  N =  10000  closed form 3.787412675525e-01  recursion 3.787412675502e-01  rel. diff 6.1e-12
+
+rooted trees:
+  N =      2  closed form 9.523809523810e-01  recursion 9.523809523810e-01  rel. diff 1.2e-16
+  N =      5  closed form 9.238454260265e-01  recursion 9.238454260265e-01  rel. diff 0.0e+00
+  N =     10  closed form 9.143398242399e-01  recursion 9.143398242399e-01  rel. diff 1.2e-16
+  N =    100  closed form 9.057875135287e-01  recursion 9.057875135287e-01  rel. diff 5.0e-15
+  N =   1000  closed form 9.049324261270e-01  recursion 9.049324261269e-01  rel. diff 1.2e-13
+  N =  10000  closed form 9.048469188305e-01  recursion 9.048469188310e-01  rel. diff 5.5e-13
+
+rooted-tree threshold N =      2: alpha_N(f) = 0.2222222222, P_N(alpha_N) = 0.900000000000
+rooted-tree threshold N =    100: alpha_N(f) = 0.1064814145, P_N(alpha_N) = 0.900000000000
+rooted-tree threshold N =  10000: alpha_N(f) = 0.1053716079, P_N(alpha_N) = 0.900000000001
+
+largest relative difference, closed form vs recursion: 6.1e-12
