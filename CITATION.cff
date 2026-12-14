@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Supplementary code: assembly probabilities and graph-theoretic aggregation weights"
+abstract: >-
+  Code that reproduces figures and quoted numerical constant in two papers on
+  aggregation and self-assembly through integer partitions: "Size-independent assembly in finite-N
+  systems" and "Structure determines distribution through graph-theoretic invariants".
+authors:
+  - family-names: Williams
+    given-names: Mobolaji
+    affiliation: "Computational Physics Laboratory, Howard University"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mowillia/Finite-N-Aggregation"
+keywords:
+  - self-assembly
+  - aggregation
+  - integer partitions
+  - statistical mechanics
+  - graph theory
